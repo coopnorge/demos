@@ -11,7 +11,7 @@ python = "3.14.6"
 rdflib-jsonld = "0.6.2"
 rdflib = "7.6.0"
 pylode = "3.5.1"
-pyyaml = "6.0.3"
+pyyaml = "6.0.4"
 #"yocho.rdflib-xtl" = "^0.3.0"
 "yocho.rdflib-xtl" = { git = "https://gitlab.com/aucampia/wip/rdflib-xtl.git", branch = "master" }
 PyGObject = "3.56.3"
