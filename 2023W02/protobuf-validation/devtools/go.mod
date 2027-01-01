@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/cortesi/modd v0.8.1
-	github.com/envoyproxy/protoc-gen-validate v1.3.3
+	github.com/envoyproxy/protoc-gen-validate v1.3.4
 	github.com/go-task/task/v3 v3.52.0
 	github.com/golang/mock v1.6.0
 	github.com/golang/protobuf v1.5.4
